@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CBT Exam</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- Start Screen -->
+<div id="start-screen" class="start-screen">
+  <h2>Welcome to the CBT Exam</h2>
+  <label>Enter Your Name:</label>
+  <input type="text" id="candidateNameInput" placeholder="Your Name" />
+  <button id="startBtn">Start Exam</button>
+</div>
+
+<!-- Quiz Header -->
+<div class="header hidden">
+  <div class="exam-title">CBT Quiz</div>
+  <div class="candidate-name">Candidate: <b id="candidateName">Aliyah Ajani Oluwanifemi</b></div>
+  <div id="timer">Time Left: 5:00</div>
+</div>
+
+<!-- Quiz Container -->
+<div class="container hidden">
+  <div id="question-box">
+    <h3 id="question-text"></h3>
+    <div id="options"></div>
+  </div>
+
+  <div class="navigation">
+    <button id="prevBtn">Previous</button>
+    <button id="nextBtn">Next</button>
+    <button id="submitBtn">Submit</button>
+  </div>
+
+  <div id="question-grid"></div>
+</div>
+
+<!-- Result Screen -->
+<div id="result-box" class="hidden">
+  <h2>Exam Result</h2>
+  <p id="score-text"></p>
+  <h3>Review Wrong/Unanswered Questions:</h3>
+  <div id="review"></div>
+  <button id="restartBtn">Restart Quiz</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
